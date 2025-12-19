@@ -1,0 +1,112 @@
+/* ===== Body ===== */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Main Wrapper ===== */
+.w3-main {
+    padding: 20px;
+}
+
+/* ===== Card ===== */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+/* ===== Card Header ===== */
+.card-header {
+    font-size: 18px;
+    font-weight: 600;
+    padding: 16px;
+    text-align: center;
+    color: #fff;
+    border-bottom: 1px solid #eaeaea;
+    border-radius: 0;
+    background: linear-gradient(90deg, #f59e0b, #d97706); /* warning gradient */
+}
+
+/* ===== Card Body ===== */
+.card-body {
+    padding: 25px;
+}
+
+/* ===== Form ===== */
+form {
+    display: grid;
+    gap: 20px;
+}
+
+form .form-label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+    color: #374151;
+}
+
+form .form-control {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form .form-control:focus {
+    border-color: #f59e0b;
+    box-shadow: 0 0 6px rgba(245,158,11,0.3);
+    outline: none;
+}
+
+/* ===== Image Preview ===== */
+img {
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    padding: 12px 20px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border: none;
+}
+
+.btn-warning {
+    background: #f59e0b;
+    color: #fff;
+}
+
+.btn-warning:hover {
+    background: #d97706;
+}
+
+.btn-secondary {
+    background: #6b7280;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background: #4b5563;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .card {
+        margin: 20px;
+    }
+    form {
+        gap: 15px;
+    }
+}

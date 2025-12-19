@@ -1,0 +1,273 @@
+/* General */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;   /* Center horizontally */
+    align-items: flex-start;   /* Keep at top but centered */
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Page Title */
+h2 {
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Add New Job Section */
+.card {
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto;  /* Center horizontally */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background: #fff;
+    padding: 20px;
+}
+
+.card-header {
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: 12px 15px;
+    text-align: center;
+}
+
+/* Form Inputs */
+form {
+    display: grid;
+   
+    gap: 15px;
+}
+
+form .form-control {
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 100%;
+}
+
+form .btn {
+  
+    border-radius: 6px;
+    font-weight: 500;
+    padding: 12px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+form .btn:hover {
+    background: #0056b3;
+}
+
+/* Job List Table */
+.table-container {
+    width: 90%;
+    margin: 30px auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+.table thead {
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+    color: white;
+    font-weight: 600;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+    transition: 0.3s;
+}
+
+.table td, .table th {
+    text-align: center;
+    vertical-align: middle;
+    padding: 12px;
+}
+
+/* Job Image */
+.table img {
+    border-radius: 5px;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+/* Action Buttons */
+.btn-edit {
+    background-color: #ffc107;
+    color: #000;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: 5px;
+    border: none;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: #fff;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Admin Form Section */
+.admin-form-section {
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Form Styling */
+.admin-form .form-group {
+    margin-bottom: 18px;
+}
+
+.admin-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #34495e;
+}
+
+.admin-form .form-control {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dcdfe3;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.admin-form .form-control:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 6px rgba(52,152,219,0.3);
+    outline: none;
+}
+
+/* Submit Button */
+.btn-submit {
+    background: #3498db;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+    background: #2980b9;
+}
+
+/* ===== Job Management Table Card ===== */
+.card.shadow-sm {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.card-header {
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px 18px;
+    letter-spacing: 0.5px;
+}
+
+.card-body {
+    padding: 18px;
+}
+
+/* ===== Table Styling ===== */
+.table {
+    font-size: 14px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background: #1e293b;   /* dark header */
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 14px;
+}
+
+.table-bordered td, 
+.table-bordered th {
+    border: 1px solid #e5e7eb;
+}
+
+.table td {
+    vertical-align: middle;
+    font-size: 14px;
+    color: #374151;
+}
+
+.table tbody tr:hover {
+    background-color: #f9fafb;
+    transition: background 0.2s ease-in-out;
+}
+
+/* ===== Job Image in Table ===== */
+.table img {
+    border-radius: 6px;
+    object-fit: cover;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* ===== Action Buttons in Table ===== */
+.table .btn-sm {
+    padding: 4px 10px;
+    font-size: 13px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.btn-primary.btn-sm {
+    background-color: #f9fafc;
+    border-color: #a4bcec;
+}
+
+.btn-primary.btn-sm:hover {
+    background-color: #a1bdf5;
+}
+
+
+/* ===== Responsive ===== */
+
+@media (max-width: 992px) {
+    .table-responsive {
+        font-size: 13px;
+    }
+    .table img {
+        width: 40px;
+        height: 40px;
+    }
+}
